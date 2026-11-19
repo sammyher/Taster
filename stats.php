@@ -47,7 +47,7 @@ $beerStats = [];
 $errorMessage = '';
 
 try {
-    // A registered participant may view stats only for their own completed event.
+    // A registered participant may view stats only for their own active or archived event.
     $eventStatement = $pdo->prepare(
         "SELECT DISTINCT e.ID, e.Title, e.Type, e.State, e.CreatedAt
          FROM Events e
@@ -55,7 +55,7 @@ try {
              ON event_participant.EventID = e.ID
          WHERE e.ID = :event_id
            AND event_participant.AccountID = :account_id
-           AND LOWER(e.State) NOT IN ('draft', 'open')
+           AND LOWER(e.State) IN ('open', 'ongoing', 'archived')
          LIMIT 1"
     );
     $eventStatement->execute([
@@ -66,7 +66,7 @@ try {
 
     if ($event === null) {
         http_response_code(404);
-        exit('That completed event is not available for this account.');
+        exit('That event is not available for this account.');
     }
 
     $statsStatement = $pdo->prepare(
@@ -348,7 +348,7 @@ $ratingGradient = $ratingTotal > 0
         </section>
     <?php endif; ?>
 
-    <a class="footer-link" href="account.php">&larr; Back to archived events</a>
+    <a class="footer-link" href="account.php">&larr; Back to events</a>
 </main>
 </body>
 </html>

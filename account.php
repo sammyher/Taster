@@ -28,7 +28,7 @@ $archivedEventsStatement = $pdo->prepare(
      LEFT JOIN Reviews r
          ON r.ParticipantID = review_participant.ID
      WHERE event_participant.AccountID = :account_id
-       AND LOWER(e.State) NOT IN ('draft', 'open')
+       AND LOWER(e.State) IN ('open', 'ongoing', 'archived')
      GROUP BY e.ID, e.Title, e.Type, e.State, e.CreatedAt
      ORDER BY e.CreatedAt DESC, e.Title ASC"
 );
@@ -95,13 +95,13 @@ $archivedEvents = $archivedEventsStatement->fetchAll();
             <div id="emptyListMessage" class="empty-state">No favorite beers added yet.</div>
         </div>
 
-        <!-- Archived Events Section -->
+        <!-- Event Statistics Section -->
         <div class="section-card">
-            <h2>Archived Events</h2>
+            <h2>Event Statistics</h2>
             <?php if ($archivedEvents === []): ?>
-                <p class="empty-state">No past events found.</p>
+                <p class="empty-state">No active or past events found.</p>
             <?php else: ?>
-                <p class="empty-state">Select an event to view its ratings and beer results.</p>
+                <p class="empty-state">Select an event to view its current ratings and beer results.</p>
                 <div class="archived-event-grid">
                     <?php foreach ($archivedEvents as $event): ?>
                         <a class="archived-event-card" href="stats.php?event=<?= urlencode((string) $event['ID']) ?>">
