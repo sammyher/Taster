@@ -131,11 +131,11 @@ $averageRating = (float) ($eventStats['average_rating'] ?? 0);
 $totalQuantity = (float) ($eventStats['total_quantity'] ?? 0);
 $ratingTotal = array_sum($ratingDistribution);
 $ratingColors = [
-    1 => '#fb7185',
-    2 => '#fb923c',
-    3 => '#facc15',
-    4 => '#4ade80',
-    5 => '#60a5fa',
+    1 => '#b42335',
+    2 => '#d06c3b',
+    3 => '#c49a4a',
+    4 => '#7f713e',
+    5 => '#0d2747',
 ];
 $ratingSegments = [];
 $ratingStart = 0;
@@ -151,7 +151,7 @@ foreach ([5, 4, 3, 2, 1] as $rating) {
 
 $ratingGradient = $ratingTotal > 0
     ? 'conic-gradient(' . implode(', ', $ratingSegments) . ')'
-    : 'conic-gradient(#e2e8f0 0deg 360deg)';
+    : 'conic-gradient(#ead49a 0deg 360deg)';
 ?>
 <!doctype html>
 <html lang="en">
@@ -162,36 +162,41 @@ $ratingGradient = $ratingTotal > 0
     <style>
         :root {
             color-scheme: light;
-            --ink: #172033;
-            --muted: #64748b;
-            --line: #e2e8f0;
-            --panel: #ffffff;
-            --page: #f8fafc;
-            --accent: #2563eb;
-            --accent-dark: #1e3a8a;
+            --ink: #102541;
+            --muted: #806b3e;
+            --line: #d6b86b;
+            --panel: rgba(255, 248, 218, .93);
+            --page: #f2d990;
+            --accent: #0d2747;
+            --accent-dark: #081d36;
+            --red: #b42335;
+            --gold: #b18b43;
         }
         * { box-sizing: border-box; }
         body {
             margin: 0;
-            background: radial-gradient(circle at top left, #dbeafe 0, transparent 34rem), var(--page);
+            background:
+                radial-gradient(circle at 15% 8%, rgba(255, 255, 255, .22) 0, transparent 24rem),
+                repeating-linear-gradient(0deg, rgba(13, 39, 71, .025) 0 1px, transparent 1px 4px),
+                var(--page);
             color: var(--ink);
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-family: "Trebuchet MS", "Segoe UI", sans-serif;
         }
         .stats-page { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; padding: 2rem 0 4rem; }
         .stats-nav { display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 2.5rem; }
         .stats-nav a { color: var(--accent); font-weight: 700; text-decoration: none; }
-        .stats-nav a:hover { text-decoration: underline; }
+        .stats-nav a:hover { color: var(--red); text-decoration: underline; }
         .hero { display: flex; justify-content: space-between; gap: 2rem; align-items: end; margin-bottom: 1.75rem; }
-        .eyebrow { margin: 0 0 .4rem; color: var(--accent); font-size: .8rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
-        h1, h2, h3 { margin: 0; }
-        h1 { font-size: clamp(2rem, 5vw, 3.5rem); letter-spacing: -.05em; }
+        .eyebrow { margin: 0 0 .4rem; color: var(--red); font-size: .8rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+        h1, h2, h3 { margin: 0; font-family: Georgia, "Times New Roman", serif; }
+        h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2rem, 5vw, 3.5rem); font-style: italic; letter-spacing: -.055em; }
         .hero-meta { margin: .6rem 0 0; color: var(--muted); }
-        .hero-badge { padding: .65rem .9rem; color: #1e3a8a; background: #dbeafe; border: 1px solid #bfdbfe; border-radius: 999px; font-weight: 800; white-space: nowrap; }
-        .panel { padding: 1.35rem; background: rgba(255, 255, 255, .92); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 12px 32px rgba(15, 23, 42, .07); }
-        .error { color: #991b1b; background: #fef2f2; border-color: #fecaca; }
+        .hero-badge { padding: .65rem .9rem; color: #fff8da; background: var(--red); border: 1px solid #8e1b2b; border-radius: 999px; font-weight: 800; white-space: nowrap; }
+        .panel { padding: 1.35rem; background: var(--panel); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 12px 32px rgba(86, 58, 17, .12); }
+        .error { color: #7b1728; background: #f9e7b4; border-color: #c98d78; }
         .metric-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-bottom: 1rem; }
         .metric { position: relative; overflow: hidden; padding: 1.25rem; }
-        .metric::after { content: ""; position: absolute; width: 6rem; height: 6rem; right: -2rem; top: -2rem; background: #dbeafe; border-radius: 50%; opacity: .7; }
+        .metric::after { content: ""; position: absolute; width: 6rem; height: 6rem; right: -2rem; top: -2rem; background: #e2c477; border-radius: 50%; opacity: .7; }
         .metric-label { position: relative; z-index: 1; display: block; color: var(--muted); font-size: .9rem; }
         .metric-value { position: relative; z-index: 1; display: block; margin-top: .35rem; font-size: 2rem; letter-spacing: -.04em; }
         .visual-grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 1rem; margin-bottom: 1rem; }
@@ -205,16 +210,16 @@ $ratingGradient = $ratingTotal > 0
         .donut-center strong { display: block; font-size: 1.55rem; }
         .donut-center span { color: var(--muted); font-size: .75rem; }
         .rating-row { display: grid; grid-template-columns: 2.5rem 1fr 2rem; align-items: center; gap: .55rem; margin: .7rem 0; font-size: .85rem; }
-        .rating-track { height: .7rem; overflow: hidden; background: #e2e8f0; border-radius: 999px; }
+        .rating-track { height: .7rem; overflow: hidden; background: #ead9a8; border-radius: 999px; }
         .rating-track span { display: block; height: 100%; border-radius: inherit; }
         .rating-row strong { text-align: right; }
         .beer-list { display: grid; gap: .9rem; }
         .beer-row { display: grid; grid-template-columns: 2rem minmax(8rem, 1fr) 5rem; gap: .75rem; align-items: center; }
-        .beer-rank { display: grid; place-items: center; width: 2rem; height: 2rem; color: #1e3a8a; background: #dbeafe; border-radius: 50%; font-weight: 800; }
+        .beer-rank { display: grid; place-items: center; width: 2rem; height: 2rem; color: #fff8da; background: var(--accent); border-radius: 50%; font-weight: 800; }
         .beer-name { font-weight: 800; }
         .beer-meta { display: block; margin-top: .15rem; color: var(--muted); font-size: .8rem; }
-        .beer-meter { height: .55rem; margin-top: .45rem; overflow: hidden; background: #e2e8f0; border-radius: 999px; }
-        .beer-meter span { display: block; height: 100%; background: linear-gradient(90deg, #2563eb, #60a5fa); border-radius: inherit; }
+        .beer-meter { height: .55rem; margin-top: .45rem; overflow: hidden; background: #ead9a8; border-radius: 999px; }
+        .beer-meter span { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--red)); border-radius: inherit; }
         .beer-score { text-align: right; font-weight: 800; }
         .beer-score small { display: block; color: var(--muted); font-weight: 500; }
         .table-wrap { overflow-x: auto; }
@@ -223,7 +228,7 @@ $ratingGradient = $ratingTotal > 0
         th { color: var(--muted); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; }
         td:not(:first-child), th:not(:first-child) { text-align: right; }
         .empty { color: var(--muted); margin: 0; }
-        .footer-link { display: inline-block; margin-top: 1.25rem; color: var(--accent); font-weight: 700; text-decoration: none; }
+        .footer-link { display: inline-block; margin-top: 1.25rem; color: var(--red); font-weight: 700; text-decoration: none; }
         .footer-link:hover { text-decoration: underline; }
         @media (max-width: 820px) { .metric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .visual-grid { grid-template-columns: 1fr; } }
         @media (max-width: 520px) { .stats-page { width: min(100% - 1rem, 1120px); padding-top: 1rem; } .hero { display: block; } .hero-badge { display: inline-block; margin-top: 1rem; } .metric-grid { grid-template-columns: 1fr 1fr; gap: .65rem; } .metric { padding: 1rem; } .metric-value { font-size: 1.55rem; } .rating-summary { grid-template-columns: 1fr; justify-items: center; } .rating-summary .rating-legend { width: 100%; } }
