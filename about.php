@@ -148,6 +148,23 @@
     </div>
 
     <div class="about-card">
+        <h2>Revisions Based on Feedback</h2>
+        <p>What each of us changed after getting feedback on our Phase 1 draft:</p>
+
+        <div class="blog-accordion">
+            <!-- Sammy -->
+            <details class="blog-item">
+                <summary>Sammy &mdash; Accounts &amp; Authentication</summary>
+                <div class="blog-content">
+                    <p>The first piece of feedback we got was that About shouldn't be the first option on the landing page, and that it could go at the bottom or in the top right. I moved it to the top right. Once it was up there, it made sense to move Log in and Host Event up there too, so I did. Now the landing page is pretty much just the Taster title and a box for your event PIN, which is the main thing people come to the site for anyway.</p>
+                    <p>The second piece of feedback was to rename the Host button to Host Event so it's clearer what it does, so I changed that. I also worked on the overall look of the site. Before, it was basically a plain white page. Now it uses a color palette and font inspired by a Coors Banquet can, with the navy, red, and gold. After you log in, your first name shows up in the top right so you know you're signed in, with a Log out button right next to it.</p>
+                    <p>I also wanted to make it easier for people to get into an event. Joining anonymously is now the default, so you just type in the event PIN and hit Enter without needing an account. If someone does want an account, they can sign up from the top right, and I added a Continue with Google option so they don't have to make up another username and password.</p>
+                </div>
+            </details>
+        </div>
+    </div>
+
+    <div class="about-card">
         <h2>Technical Outline &amp; Source Code</h2>
         <p>Review our system architecture and design specifications in the <a href="https://docs.google.com/document/d/1dfCry6wpkj--Ruhn2XKI8LKusiPYoQdxq18HO-BxHRA/edit?tab=t.0" target="_blank" rel="noopener noreferrer">Technical Outline (Google Docs) &rarr;</a></p>
         <p>Taster is developed as an open-source database project for CS514. Explore our codebase, tech stack, and development history on GitHub:</p>
