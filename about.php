@@ -151,6 +151,10 @@
                 <div class="blog-content">
                     <h4 class="blog-phase">Phase 1</h4>
                     <p>Taster is a platform for beer tasting events where hosts can organize gatherings while attendees sample beers, submit reviews, and compare their impressions. The project is unique because it pairs event management with structured review data, so the attendees feel more involved during and after the event. Archived statistics, rating trends, and beer-by-beer insights keep the tasting alive afterward, which makes Taster more than just a social event tool or a typical beer-rating app.</p>
+                    <h4 class="blog-phase">Phase 2</h4>
+                    <p>Taster is a platform created for beer tasting events that allows hosts to organize gatherings while attendees sample beers, submit reviews, and compare their impressions. Although the first impressions we got did not fit what the tone for the project is, the project continued to develop smoothly, and we successfully expanded the statistics experience so users can view meaningful results from both ongoing and archived events.</p>
+                    <p>I was responsible for creating the statistics page which presents review counts, reviewer participation, average ratings, beer rankings, rating distributions, and recorded quantities in a clear visual format. We also improved the project’s color scheme, typography, and mobile responsiveness, giving the experience a warmer and more polished design while keeping it easy to use on phones and larger screens.</p>
+                    <p>Overall, the project progressed well because the event-management and review features worked together as planned. Taster now gives users a way to participate during an event and return afterward to explore the results, making each tasting more interactive, organized, and memorable. These improvements continue to distinguish Taster from both a standard event-planning tool and a typical beer-rating application.</p>
                 </div>
             </details>
         </div>
