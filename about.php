@@ -93,7 +93,7 @@
     </div>
 
     <div class="about-card">
-        <h2>Blog Drafts</h2>
+        <h2>Team Blog: Phase 1 &amp; Phase 2</h2>
         <p>Individual thoughts on the project and why it's unique from each member of our engineering team:</p>
         
         <div class="blog-accordion">
@@ -101,7 +101,11 @@
             <details class="blog-item">
                 <summary>Sammy &mdash; Accounts &amp; Authentication</summary>
                 <div class="blog-content">
+                    <h4 class="blog-phase">Phase 1</h4>
                     <p>Taster is a review and event management platform that allows users to join beer tasting events, log ratings, and save personal favorite drinks. It gets rid of the manual paperwork and replaces it with an intuitive digital platform. Taster is unique because it allows breweries to collect statistics on users and events insights. This helps brewmasters and marketing teams forecast demand, perfect recipes, and track trends. Additionally, it allows users to share their thoughts, see the amount of alcohol consumed, and keep tabs of their archived events.</p>
+                    <h4 class="blog-phase">Phase 2</h4>
+                    <p>Now that we're through Phase 2, what I like most about Taster is how simple it is. A host can set up an event, share the PIN, and everyone's ready to go. When you land on the site there's really only one thing to do: type in the event PIN and hit Enter. You don't need an account to join, so getting into an event takes a few seconds. If you do want an account so you can save your reviews and favorite beers, signing up is just as easy, and you can skip making a password altogether by continuing with Google.</p>
+                    <p>Taster is also completely web based, so nobody has to download an app to use it. Everyone at the tasting can just pull it up in their phone's browser and join right away. That's a big part of what makes it unique to me. A lot of apps like this make you install something and create an account before you can do anything, and Taster lets you skip all of that and just start tasting.</p>
                 </div>
             </details>
 
@@ -109,6 +113,7 @@
             <details class="blog-item">
                 <summary>Carter &mdash; Event Setup &amp; Infrastructure</summary>
                 <div class="blog-content">
+                    <h4 class="blog-phase">Phase 1</h4>
                     <p>Taster is a great browser-based application that allows you and your friends to compare opinions on the beers you love to sip as a crew. Rather than posting your reviews for the whole world to see, Taster focuses on the intimate atmosphere of tight-knit drinking sessions by evaluating your reviews in the context of a personal lobby. This allows you to collect statistics on just what your crew finds important -- not everybody else. For businesses, Taster also offers the opportunity to collect tasting room data that can be used to inform business decisions through a quantitative representation of what the public thinks of your beers.</p>
                 </div>
             </details>
@@ -117,6 +122,7 @@
             <details class="blog-item">
                 <summary>Charlie &mdash; Beer Catalog</summary>
                 <div class="blog-content">
+                    <h4 class="blog-phase">Phase 1</h4>
                     <p>Taster is a beer-tasting tool that allows hosts to organize beer-tasting events. Hosts can select beers from our database or create custom beers if a beer is not already available. Taster is unique because it allows users to view beer-related statistics from their event, such as the amount of alcohol consumed and the different ABV levels included, adding a fun and interactive aspect to hosting beer-tasting events.</p>
                 </div>
             </details>
@@ -125,6 +131,7 @@
             <details class="blog-item">
                 <summary>Paul &mdash; Participation</summary>
                 <div class="blog-content">
+                    <h4 class="blog-phase">Phase 1</h4>
                     <p>Best put, Tastr is a melding of Letterboxd (a popular website and mobile app for film reviews) and Jackbox (an easily accessible browser game that can handle a large number of participants concurrently as well as across several instances). All of this, but for beer! You can host your own beer review session while out with the boys at a brewery and doing flights or pints, or join a pub-wide event at participating locations to see how the beer menu is holding up tonight. Reviews can be tied to accounts so people can peruse their own preferences, highlights, and lowlights, and breweries can utilize this information to curate their own menus and see how their newest brew is doing</p>
                 </div>
             </details>
@@ -133,6 +140,7 @@
             <details class="blog-item">
                 <summary>Justin &mdash; Reviews</summary>
                 <div class="blog-content">
+                    <h4 class="blog-phase">Phase 1</h4>
                     <p>Taster is a web-based platform that focuses on beer tasting events that are more organized and interactive. Users can join events made by event organizers to post reviews of the beers they tried at the event, including ratings and descriptions. Hosts can create and customize their own events, as well as having tools to manage participants, beer data, and event access. Our project is unique as it can enhance the experience of the members, allowing them to share their thoughts on their favorite beers and see what others think. Additionally, the project supports registered users and guests, granting flexibility for casual events while still allowing everyone’s thoughts to be heard.</p>
                 </div>
             </details>
@@ -141,6 +149,7 @@
             <details class="blog-item">
                 <summary>Elijah &mdash; Statistics</summary>
                 <div class="blog-content">
+                    <h4 class="blog-phase">Phase 1</h4>
                     <p>Taster is a platform for beer tasting events where hosts can organize gatherings while attendees sample beers, submit reviews, and compare their impressions. The project is unique because it pairs event management with structured review data, so the attendees feel more involved during and after the event. Archived statistics, rating trends, and beer-by-beer insights keep the tasting alive afterward, which makes Taster more than just a social event tool or a typical beer-rating app.</p>
                 </div>
             </details>
