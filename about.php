@@ -124,6 +124,10 @@
                 <div class="blog-content">
                     <h4 class="blog-phase">Phase 1</h4>
                     <p>Taster is a beer-tasting tool that allows hosts to organize beer-tasting events. Hosts can select beers from our database or create custom beers if a beer is not already available. Taster is unique because it allows users to view beer-related statistics from their event, such as the amount of alcohol consumed and the different ABV levels included, adding a fun and interactive aspect to hosting beer-tasting events.</p>
+                    <h4 class="blog-phase">Phase 2</h4>
+                    <p>During Phase 1, I mainly worked on setting up the beer catalog and organizing the beer information that Taster uses. The idea was to give hosts a way to find beers for their events instead of having to manually keep track of everything. I also worked on the basic process of searching for beers and adding them to an event.</p>
+                    <p>For Phase 2, I worked more on the beer catalog features and how they connect to the rest of the event setup. I worked on beer search, favorites filtering, custom beer creation, and selecting beers for stands and tour stops. I also spent a lot of time improving the design of these pages so they matched the landing page and worked better on phones. While testing, I fixed issues with empty searches, validation messages, notifications, and the beer-selection process.</p>
+                    <p>One thing I learned from this project was how many different parts of the website have to work together for one feature to function correctly. The beer catalog connects to favorites, custom beers, event stands, and the beer lists that hosts create. I had to pay attention to how the database information was being used while also making sure the pages were easy to understand. Overall, I learned more about connecting database features to the front end and making sure the user experience still works after everything is combined.</p>
                 </div>
             </details>
 
@@ -142,6 +146,10 @@
                 <div class="blog-content">
                     <h4 class="blog-phase">Phase 1</h4>
                     <p>Taster is a web-based platform that focuses on beer tasting events that are more organized and interactive. Users can join events made by event organizers to post reviews of the beers they tried at the event, including ratings and descriptions. Hosts can create and customize their own events, as well as having tools to manage participants, beer data, and event access. Our project is unique as it can enhance the experience of the members, allowing them to share their thoughts on their favorite beers and see what others think. Additionally, the project supports registered users and guests, granting flexibility for casual events while still allowing everyone’s thoughts to be heard.</p>
+                    <h4 class="blog-phase">Phase 2</h4>
+                    <p>During Phase 2, I expanded Taster's participant review system. Users can now submit reviews for specific beers during an event with an interactive star rating, quantity and unit selection, and tags such as hoppy, fruity, crisp, and malty. Additionally, users can also view other participants' reviews and upvote reviews they find helpful.</p>
+                    <p>I also worked with the database structure behind these features. Reviews are connected to the participants, events, and beers through foreign keys. I also added database support for tags, review upvotes, favorite beers, and timestamps. Account features were also implemented to allow users to save favorite beers and view reviews from archived events.</p>
+                    <p>One important improvement was separating active and archived events. Users can edit or delete their own reviews during an ongoing event, but reviews for archived events are locked from edits. This made the system more realistic and it helped preserve information from past events. Working on the project allowed me to understand how PHP pages, forms, sessions, and relational database tables work together in a complete application.</p>
                 </div>
             </details>
 
@@ -172,6 +180,22 @@
                     <p>The first piece of feedback we got was that About shouldn't be the first option on the landing page, and that it could go at the bottom or in the top right. I moved it to the top right. Once it was up there, it made sense to move Log in and Host Event up there too, so I did. Now the landing page is pretty much just the Taster title and a box for your event PIN, which is the main thing people come to the site for anyway.</p>
                     <p>The second piece of feedback was to rename the Host button to Host Event so it's clearer what it does, so I changed that. I also worked on the overall look of the site. Before, it was basically a plain white page. Now it uses a color palette and font inspired by a Coors Banquet can, with the navy, red, and gold. After you log in, your first name shows up in the top right so you know you're signed in, with a Log out button right next to it.</p>
                     <p>I also wanted to make it easier for people to get into an event. Joining anonymously is now the default, so you just type in the event PIN and hit Enter without needing an account. If someone does want an account, they can sign up from the top right, and I added a Continue with Google option so they don't have to make up another username and password.</p>
+                </div>
+            </details>
+
+            <!-- Charlie -->
+            <details class="blog-item">
+                <summary>Charlie &mdash; Beer Catalog</summary>
+                <div class="blog-content">
+                    <p>Based on the feedback from Phase 1, I made the beer-related pages more consistent with the landing page and easier to use on mobile. I changed the colors, buttons, spacing, input fields, and navigation so the pages followed the same Coors Banquet-inspired style. I also changed how the beer search results appear on mobile so they are shown one at a time instead of making the page feel too crowded. I also fixed some smaller issues that came up while testing the pages. These included searches with no results, favorites-only searches, custom beer validation, fading notifications, and the process of moving between event setup, stands, tour stops, and beer selection.</p>
+                </div>
+            </details>
+
+            <!-- Justin -->
+            <details class="blog-item">
+                <summary>Justin &mdash; Reviews</summary>
+                <div class="blog-content">
+                    <p>Based on feedback given, I improved the review experience by adding interactive star ratings, fixed review tags, quantity units, review timestamps, upvotes, and edit/delete functions. I also organized reviews into readable cards and created an archived-event view so participants can browse reviews from previous events.</p>
                 </div>
             </details>
         </div>
